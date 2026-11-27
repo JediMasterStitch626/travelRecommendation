@@ -31,20 +31,28 @@ function searchDestination() {
 		.then(data => {
 			const matches = [];
 
-			// 1. Check category keywords ("beach"/"beaches", "temple"/"temples")
+			// 1. Check category keywords ("beach"/"beaches", "temple"/"temples", "country"/"countries")
 			if (input === 'beach' || input === 'beaches') {
 				matches.push(...data.beaches);
 			} else if (input === 'temple' || input === 'temples') {
 				matches.push(...data.temples);
+			} else if (input === 'country' || input === 'countries') {
+				data.countries.forEach(country => {
+					matches.push(...country.cities);
+				});
 			}
 
 			// 2. Check countries (returns matching country's cities) and individual cities
 			data.countries.forEach(country => {
 				if (country.name.toLowerCase().includes(input)) {
-					matches.push(...country.cities);
+					country.cities.forEach(city => {
+						if (!matches.includes(city)) {
+							matches.push(city);
+						}
+					});
 				} else {
 					country.cities.forEach(city => {
-						if (city.name.toLowerCase().includes(input)) {
+						if (city.name.toLowerCase().includes(input) && !matches.includes(city)) {
 							matches.push(city);
 						}
 					});
