@@ -1,0 +1,192 @@
+/* Basic CSS for the navigation bar */
+
+*{
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    // background-color: #f0f0f0;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+}
+
+nav h1 {
+    font-stlye: italic;
+    text-align: left;
+}
+  
+nav ul {
+    list-style-type: none;
+    /* padding: 0; */
+}
+  
+nav ul li {
+    display: inline;
+    margin-right: 10px;
+}
+  
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+  
+/* Basic CSS for the form elements */
+
+body {
+    font-family: Arial, sans-serif;
+    /* margin: 20px; */
+    background-image: url('./travel_background.jpeg');
+    background-size: cover;       /* Scales the image to fill the screen */
+    background-repeat: no-repeat; /* Prevents the image from tiling */
+    background-position: center;  /* Centers the image */
+    background-attachment: fixed; /* Keeps it steady when scrolling */
+}
+
+#logo {
+   width: 100px;
+   height: 100px;
+}
+
+#person {
+   width: 50px;
+   height: 50px;
+}
+  
+h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+// #company_name {
+//     font-stlye: italic;
+//     text-align: left;
+// }
+
+div {
+    margin-bottom: 10px; 
+}
+
+.container {
+    // display: flex;
+    // border: 2px solid #ff0000;
+    margin: 10px;
+    padding: 20px;
+    // box-sizing: border-box;
+    // border-color: #ff0000;
+    // align-items: center;
+    // justify-content: space-between;
+}
+
+.team {
+    display: flex;
+    // border: 2px solid #ff0000;
+    margin: 10px;
+    padding: 20px;
+    // box-sizing: border-box;
+    // border-color: #ff0000;
+    width: 1200px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.team_member {
+    display: inline-block;
+    // border: 2px solid #ff0000;
+    // margin: 10px;
+    // padding: 20px;
+    // box-sizing: border-box;
+    // border-color: #ff0000;
+    width: 300px;
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.contact {
+    display: flex;
+    // border: 2px solid #ff0000;
+    margin: 10px;
+    padding: 20px;
+    // box-sizing: border-box;
+    // border-color: #ff0000;
+    width: 1200px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.contactForm {
+    // display: flex;
+    // border: 2px solid #ff0000;
+    margin: 10px;
+    padding: 20px;
+    // box-sizing: border-box;
+    // border-color: #ff0000;
+    width: 1200px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+label {
+    display: inline-block;
+    width: 100px;
+}
+  
+input[type="text"],
+input[type="number"],
+select {
+    width: 400px;
+    padding: 5px;
+}
+
+textarea {
+    width: 400px;
+    height: 120px;
+    padding: 5px;
+}
+  
+button {
+    padding: 7px 15px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+  
+button:hover {
+    background-color: #45a049;
+}
+  
+/* Basic CSS for the report section */
+
+h2 {
+    margin-top: 30px;
+}
+  
+#report,#result {
+    padding: 10px;
+    max-width: 400px;
+    word-wrap: break-word;
+}
+
+#result {
+  min-height: 400px;
+  width: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+}
+
+#result img {
+    width: 200px;
+    height: 100px;
+}
+  
